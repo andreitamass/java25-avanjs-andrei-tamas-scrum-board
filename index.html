@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="src/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>java25-avanjs-andrei-scrum-board</title>
+  </head>
+  <body>
+
+    <header id="container">
+      <h1>Scrumboard</h1>
+      <button id="create-task-btn">Create task</button>
+    </header>
+
+    <form id="task-form">
+
+      <label for="title">Title</label>
+      <input id="title" type="text" required>
+
+      <label for="description">Description</label>
+      <textarea name="" id="description" required></textarea>
+
+      <label for="category">Category</label>
+      <select name="" id="category" required>
+        <option value="ux">UX</option>
+        <option value="frontend">Frontend</option>
+        <option value="backend">Backend</option>
+      </select>
+
+      <button id="submit-task">Submit task</button>
+
+    </form>
+
+
+    <div id="app">
+      <div id="todo">
+        <h2>To Do</h2>
+      </div>
+
+      <div id="inprogress">
+        <h2>In progress</h2>
+      </div>
+
+      <div id="done">
+        <h2>Done</h2>
+      </div>
+
+
+    </div>
+
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

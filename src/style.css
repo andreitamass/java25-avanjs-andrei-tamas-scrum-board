@@ -1,0 +1,37 @@
+#container {
+  text-align: center;
+}
+
+#task-form {
+  display: none;
+  text-align: center;
+  grid-area: 1 / 2 / 3;
+}
+
+label {
+  display: block;
+}
+
+#app {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+#todo,
+#inprogress,
+#done {
+  border: 1px solid lightgray;
+  border-radius: 8px;
+  padding: 15px;
+  min-width: 250px;
+  background-color: #f4f5f7;
+}
+
+.task-card {
+  border: 1px solid lightgray;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 10px;
+  background-color: white;
+}
